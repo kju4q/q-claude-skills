@@ -27,6 +27,7 @@ For when you need to understand a problem before you try to solve it.
 - [The Five Chains](thinking/the-five-chains.md) — five four-message sequences for getting Claude past its first answer, every message written out ready to paste
 - [Five 2026 techniques](skills/thinking/techniques-2026.md): Fail, Taste, True, Flip and Bio, five three-prompt chains for finding the failure already underway, your unwritten rules, the assumption a plan rests on, the weaker side of an argument, and who your last month says you are
 - [Trust questions](skills/thinking/trust-questions.md): the four questions I run before anything an agent built gets merged, plus the habit of reading its raw commands before its summary
+- [Round three](skills/thinking/techniques-round-three.md): Fresh, Expect, Unasked, Restart and Friday, five techniques for a second opinion from a chat with no memory, writing my guess before Claude runs anything, finding the change I didn't ask for, restarting a long chat from three lines, and a weekly review that argues for one thing to ship
 
 The thinking skill works in Claude Code, Codex, and Cursor.
 

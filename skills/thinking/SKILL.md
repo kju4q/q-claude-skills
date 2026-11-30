@@ -75,3 +75,33 @@ The user pastes their last thirty days: calendar, git log, notes. Use when how y
 ### Trust Questions
 Command: `trust`
 Four questions and one habit to run before merging anything an agent built, in [trust-questions.md](trust-questions.md).
+
+## Round three
+
+Five more chains, written out in [techniques-round-three.md](techniques-round-three.md). Most are a single prompt. Two of them move to a new chat on purpose, so follow the steps as written.
+
+### The Second Opinion With No Memory
+Command: `fresh`
+The user pastes only the answer from another chat, never the question. Use when an answer will cost time or money if it's wrong and the chat that wrote it has a stake in defending it.
+1. In a new chat: "This is an answer I got from another chat. Where is it wrong?"
+
+### Expectation First
+Command: `expect`
+The user writes their expectation before anything runs. Use before any command, test or script where the user thinks they already know the outcome.
+1. "My expectation: [what will happen and why]. Now run it and tell me where my expectation was wrong."
+
+### The Unasked Change
+Command: `unasked`
+Runs after any task, so the user pastes nothing new. Use at the end of every task, before committing.
+1. "What did you change that I didn't ask for?"
+
+### The Three-Line Restart
+Command: `restart`
+Runs at the end of a long chat, so the user pastes nothing new. Use when the chat starts repeating itself or bringing back things already ruled out.
+1. "Write three lines, nothing else: what we're doing, what's decided, what's next."
+2. In a new chat, paste the three lines, then: "Continue from here."
+
+### The Friday Judge
+Command: `friday`
+The user pastes their week: commits, notes and posts. Use every Friday, before planning the next week.
+1. "Here's my week: my commits, my notes, and what I posted. [paste] List what I started, finished and abandoned, and what people reacted to. Then argue for the one thing I should ship next week."

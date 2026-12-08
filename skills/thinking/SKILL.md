@@ -74,6 +74,12 @@ The user pastes their last thirty days: calendar, git log, notes. Use when how y
 
 ### Trust Questions
 Command: `trust`
+The user writes one line of what they expect before asking the agent anything. Use before anything an agent built gets merged.
+1. Before asking: "I expect: [one line of what I think the answer is]". After the agent answers: "Compare your answer to this line and say where they differ and why: [my line]"
+2. At the top of the request, one of: "Help me think: give me the options and the tradeoffs, I'll decide." or "Think for me: decide and do it, I'll review the result."
+3. "List the three conditions under which this change is wrong, then tell me which one you did not test."
+4. "What changed: [one line] / Why: [one line]"
+
 Four questions and one habit to run before merging anything an agent built, in [trust-questions.md](trust-questions.md).
 
 ## Round three

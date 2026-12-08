@@ -57,8 +57,10 @@ Why: [one line]
 
 I read the commands the agent ran and their raw output before I read its summary. The summary is the agent's story about the work. The commands and output are the work. A test run that printed 3 failures and a summary that says all tests pass is the exact thing I'm looking for, and I only catch it in the raw output.
 
-In Claude Code, I press Ctrl+O to open the transcript viewer, which shows every tool call with its full input and output. I checked this against the [interactive mode docs](https://code.claude.com/docs/en/interactive-mode) on November 12, 2026. Keybindings can be changed, so if Ctrl+O does nothing for you, check `~/.claude/keybindings.json`.
+In Claude Code, Ctrl+O opens the transcript, every tool call with its full input and output. I read that before the summary.
 
-In Codex, I use the Show details expansion on each command to see what ran and what it printed. I couldn't find that label in the current Codex docs, so check what your version calls it.
+In Codex, expand each command in the transcript to see what ran and what it printed, and read those before the summary.
 
 Source: [Cognitive Surrender by Addy Osmani](https://addyosmani.com/blog/cognitive-surrender/)
+
+These four run as a chain in the thinking skill: https://github.com/kju4q/q-claude-skills/tree/main/skills/thinking

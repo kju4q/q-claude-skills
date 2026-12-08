@@ -35,7 +35,7 @@ Finds the wrong mental model under a recurring conflict or a process that keeps 
 
 ## Chains
 
-Each of these is a chain of three prompts run in order in the same conversation. Every prompt reacts to the answer before it, so do not skip ahead or start a new chat between steps. The user pastes the material named in the first prompt, and the next two use only what the chain has produced so far.
+Each of these is a chain of three or four prompts run in order in the same conversation. Every prompt reacts to the answer before it, so do not skip ahead or start a new chat between steps. The user pastes the material named in the first prompt, and the rest use only what the chain has produced so far.
 
 ### The Failure Script
 Command: `fail`
